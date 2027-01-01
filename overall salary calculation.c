@@ -9,7 +9,7 @@ int main()
 	da= basic_salary*40/100;
 	hra= basic_salary*20/100;
 	
-	gross_salary= basic_salary+DA+HRA;
+	gross_salary= basic_salary+da+hra;
 	
 	printf("This is your dearness allowance:%2f\n",da);
 	
